@@ -83,6 +83,7 @@
 	- [Compression](#compression)
 	- [Network](#network)
 	- [Database](#database)
+	- [Search](#search)
 	- [Testing](#testing)
 	- [Security](#security)
 	- [Benchmarking](#benchmarking)
@@ -582,6 +583,10 @@
 	- [Mongo Seeding](https://github.com/pkosiec/mongo-seeding) - Populate MongoDB databases with JavaScript and JSON files.
 	- [@databases](https://github.com/ForbesLindesay/atdatabases) - Query PostgreSQL, MySQL and SQLite3 with plain SQL without risking SQL injection.
 	- [pg-mem](https://github.com/oguimbal/pg-mem) - In-memory PostgreSQL instance for your tests.
+
+### Search
+
+- [Kiara TS](https://github.com/kapoorlabs/kiara-ts) - Search in-memory data by any combination of fields, with typo-tolerant keyword search and autocomplete.
 
 ### Testing
 
